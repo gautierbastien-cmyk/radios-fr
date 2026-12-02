@@ -18,10 +18,10 @@ RMC_URL = "https://audio.bfmtv.com/rmcradio_128.mp3"
 RMC_PATTERN = re.compile(r"rmcradio|hls-rmc\.nextradiotv", re.I)
 
 
-def alive(url):
-    """Lit le flux 5 s max : vivant si HTTP 2xx et des octets reçus."""
+def alive(url, timeout=5, ua=UA):
+    """Lit le flux quelques secondes : vivant si HTTP 2xx et des octets reçus."""
     r = subprocess.run(
-        ["curl", "-sL", "-m", "5", "-A", UA, "-o", "/dev/null",
+        ["curl", "-sL", "-m", str(timeout), "-A", ua, "-o", "/dev/null",
          "-w", "%{http_code} %{size_download}", url],
         capture_output=True, text=True)
     try:
@@ -31,9 +31,15 @@ def alive(url):
         return False
 
 
-def check_all(urls):
-    with ThreadPoolExecutor(16) as pool:
-        return dict(zip(urls, pool.map(alive, urls)))
+def check_all(urls, threads=16):
+    """Teste en parallèle, puis retente les échecs plus lentement (zeno.fm renvoie 401 sous la charge)."""
+    urls = list(dict.fromkeys(urls))
+    with ThreadPoolExecutor(threads) as pool:
+        res = dict(zip(urls, pool.map(alive, urls)))
+    retry = [u for u, ok in res.items() if not ok]
+    with ThreadPoolExecutor(4) as pool:
+        res.update(zip(retry, pool.map(lambda u: alive(u, 12, "VLC/3.0.20 LibVLC/3.0.20"), retry)))
+    return res
 
 
 def norm(s):
@@ -187,7 +193,10 @@ def main(fr_json, nts_json, out_dir, source=None):
     body = "".join(extinf(e["name"], e["url"], e["group"], e["logo"], e["country"] or "FR") for e in main_entries)
     (out / "radios-fr-short.m3u").write_text("#EXTM3U\n" + head + body)
 
-    # radios-fr-full.m3u
+    # radios-fr-full.m3u : flux Radio Browser testés, les morts écartés (une variante vivante du même nom prend la place)
+    rb_status = check_all([s["url_resolved"].strip() for s in stations], threads=48)
+    rb_dead = [s["name"] for s in stations if not rb_status[s["url_resolved"].strip()]]
+    stations = [s for s in stations if rb_status[s["url_resolved"].strip()]]
     seen, body, n_rb = set(head_urls), [], 0
     seen_keys = {dedup_key(n["name"]) for n in nts} | {dedup_key(e["name"]) for e in inde} | {"rmc"}
     for s in stations:
@@ -212,6 +221,7 @@ def main(fr_json, nts_json, out_dir, source=None):
         "inde": len(inde), "inde_dead": inde_dead,
         "nts": len(nts), "nts_dead": [n["name"] for n in nts_dead],
         "fixes": fixes, "unfixed": unfixed,
+        "radio_browser_morts": len(rb_dead),
     }, ensure_ascii=False, indent=2))
 
 
