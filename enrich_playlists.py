@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 
 UA = "radios-fr-m3u/1.0"
 PARIS = ZoneInfo("Europe/Paris")
-NTS_LOGO = "https://www.nts.live/apple-touch-icon.png"
+NTS_LOGO = "https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png"  # 960 px
 EPG_DAYS = 7
 
 
@@ -91,6 +91,9 @@ LOGO_OVERRIDES = {"radionova": "logos/radio-nova.png", "nova": "logos/radio-nova
 LOGO_OVERRIDES.update({f"fip{n.replace('-', '')}": f"logos/fip-{n}.png" for n in
                        ["rock", "jazz", "groove", "monde", "reggae", "electro", "metal", "pop", "hip-hop", "cultes"]})
 LOGO_OVERRIDES.update({"rinsefrance": "logos/rinse.png", "rinsefm": "logos/rinse.png"})
+# Logos officiels en 960 px (Wikimedia Commons) : les favicons de ces radios étaient pixelisés sur TV
+LOGO_OVERRIDES.update({"nostalgie": "logos/nostalgie.png", "cheriefm": "logos/cherie-fm.png", "skyrock": "logos/skyrock.png",
+                       "europe1": "logos/europe-1.png", "rmc": "logos/rmc.png", "kexp": "logos/kexp.png"})
 # Logos officiels en 300-600 px trouvés sur radio.net / TuneIn (nom exact) pour les radios dont le favicon
 # était trop petit : nom normalisé -> URL complète. Les logos faits main ci-dessus restent prioritaires.
 _TROUVES = Path(__file__).with_name("logos") / "overrides.json"

@@ -1,12 +1,12 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/epg.xml"
 #PLAYLIST:Radios FR – Short
-#EXTINF:-1 tvg-id="rmc.fr" tvg-name="RMC" tvg-logo="https://rmc.bfmtv.com/apple-icon-228x228.png" tvg-country="FR" group-title="📻 RMC",RMC
+#EXTINF:-1 tvg-id="rmc.fr" tvg-name="RMC" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/rmc.png" tvg-country="FR" group-title="📻 RMC",RMC
 https://audio.bfmtv.com/rmcradio_128.mp3
-#EXTINF:-1 tvg-id="nts1.fr" tvg-name="NTS 1" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS 1
+#EXTINF:-1 tvg-id="nts1.fr" tvg-name="NTS 1" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS 1
 https://stream-relay-geo.ntslive.net/stream
-#EXTINF:-1 tvg-id="nts2.fr" tvg-name="NTS 2" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS 2
+#EXTINF:-1 tvg-id="nts2.fr" tvg-name="NTS 2" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS 2
 https://stream-relay-geo.ntslive.net/stream2
-#EXTINF:-1 tvg-id="ntspoolside.fr" tvg-name="NTS – Poolside" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Poolside
+#EXTINF:-1 tvg-id="ntspoolside.fr" tvg-name="NTS – Poolside" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Poolside
 https://stream-mixtape-geo.ntslive.net/mixtape4
 #EXTINF:-1 tvg-id="ntsslowfocus.fr" tvg-name="NTS – Slow Focus" tvg-logo="https://media.ntslive.co.uk/resize/400x400/01f7cbe6-235f-4e33-8f2f-70152c91edf1_1542931200.jpeg" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Slow Focus
 https://stream-mixtape-geo.ntslive.net/mixtape
@@ -18,21 +18,21 @@ https://stream-mixtape-geo.ntslive.net/mixtape6
 https://stream-mixtape-geo.ntslive.net/mixtape5
 #EXTINF:-1 tvg-id="ntsislandtime.fr" tvg-name="NTS – Island Time" tvg-logo="https://media.ntslive.co.uk/resize/400x400/68541b02-903c-4caf-bba2-538d0b9bfedc_1590451200.jpeg" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Island Time
 https://stream-mixtape-geo.ntslive.net/mixtape21
-#EXTINF:-1 tvg-id="ntsthetube.fr" tvg-name="NTS – The Tube" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – The Tube
+#EXTINF:-1 tvg-id="ntsthetube.fr" tvg-name="NTS – The Tube" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – The Tube
 https://stream-mixtape-geo.ntslive.net/mixtape26
-#EXTINF:-1 tvg-id="ntssheetmusic.fr" tvg-name="NTS – Sheet Music" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Sheet Music
+#EXTINF:-1 tvg-id="ntssheetmusic.fr" tvg-name="NTS – Sheet Music" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Sheet Music
 https://stream-mixtape-geo.ntslive.net/mixtape35
-#EXTINF:-1 tvg-id="ntsfeelings.fr" tvg-name="NTS – Feelings" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Feelings
+#EXTINF:-1 tvg-id="ntsfeelings.fr" tvg-name="NTS – Feelings" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Feelings
 https://stream-mixtape-geo.ntslive.net/mixtape27
-#EXTINF:-1 tvg-id="ntsexpansions.fr" tvg-name="NTS – Expansions" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Expansions
+#EXTINF:-1 tvg-id="ntsexpansions.fr" tvg-name="NTS – Expansions" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Expansions
 https://stream-mixtape-geo.ntslive.net/mixtape3
 #EXTINF:-1 tvg-id="ntsraphouse.fr" tvg-name="NTS – Rap House" tvg-logo="https://media.ntslive.co.uk/resize/400x400/916a2aa3-dcc5-4eb6-abea-b2f1914fb49a_1590451200.jpeg" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Rap House
 https://stream-mixtape-geo.ntslive.net/mixtape22
-#EXTINF:-1 tvg-id="ntslabyrinth.fr" tvg-name="NTS – Labyrinth" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Labyrinth
+#EXTINF:-1 tvg-id="ntslabyrinth.fr" tvg-name="NTS – Labyrinth" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Labyrinth
 https://stream-mixtape-geo.ntslive.net/mixtape31
-#EXTINF:-1 tvg-id="ntssweat.fr" tvg-name="NTS – Sweat" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Sweat
+#EXTINF:-1 tvg-id="ntssweat.fr" tvg-name="NTS – Sweat" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Sweat
 https://stream-mixtape-geo.ntslive.net/mixtape24
-#EXTINF:-1 tvg-id="ntsotaku.fr" tvg-name="NTS – Otaku" tvg-logo="https://www.nts.live/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Otaku
+#EXTINF:-1 tvg-id="ntsotaku.fr" tvg-name="NTS – Otaku" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nts.png" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – Otaku
 https://stream-mixtape-geo.ntslive.net/mixtape36
 #EXTINF:-1 tvg-id="ntsthepit.fr" tvg-name="NTS – The Pit" tvg-logo="https://media.ntslive.co.uk/resize/400x400/9c9efb53-ce34-4a5e-997b-f8251be464a1_1668038400.jpeg" tvg-country="GB" radio="true" group-title="🌐 NTS",NTS – The Pit
 https://stream-mixtape-geo.ntslive.net/mixtape34
@@ -72,7 +72,7 @@ https://radio.intergalactic.fm/1
 https://radioraheem.out.airtime.pro/radioraheem_a
 #EXTINF:-1 tvg-id="dublab.fr" tvg-name="dublab" tvg-logo="https://station-images-prod.radio-assets.com/300/dublab.png" tvg-country="US" radio="true" group-title="📡 Radios indé",dublab
 https://dublab.out.airtime.pro/dublab_a
-#EXTINF:-1 tvg-id="kexp.fr" tvg-name="KEXP" tvg-logo="http://www.kexp.org/static/assets/img/favicon-32x32.png" tvg-country="US" radio="true" group-title="📡 Radios indé",KEXP
+#EXTINF:-1 tvg-id="kexp.fr" tvg-name="KEXP" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/kexp.png" tvg-country="US" radio="true" group-title="📡 Radios indé",KEXP
 https://kexp.streamguys1.com/kexp160.aac
 #EXTINF:-1 tvg-id="orokoradio.fr" tvg-name="Oroko Radio" tvg-logo="https://ui-avatars.com/api/?name=Oroko+Radio&size=256&background=random&bold=true&format=png" tvg-country="GH" radio="true" group-title="📡 Radios indé",Oroko Radio
 https://oroko-radio.radiocult.fm/stream
@@ -112,7 +112,7 @@ https://icecast.radiofrance.fr/fippop-midfi.mp3
 https://icecast.radiofrance.fr/fiphiphop-midfi.mp3
 #EXTINF:-1 tvg-id="rtl.fr" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" tvg-country="FR" group-title="📰 Info",RTL
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
-#EXTINF:-1 tvg-id="europe1.fr" tvg-name="Europe 1" tvg-logo="https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg" tvg-country="FR" group-title="📰 Info",Europe 1
+#EXTINF:-1 tvg-id="europe1.fr" tvg-name="Europe 1" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/europe-1.png" tvg-country="FR" group-title="📰 Info",Europe 1
 https://stream.europe1.fr/europe1.mp3
 #EXTINF:-1 tvg-id="rfimonde.fr" tvg-name="RFI Monde" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RFI_logo_2013.svg/500px-RFI_logo_2013.svg.png" tvg-country="FR" group-title="📰 Info",RFI Monde
 https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3
@@ -128,13 +128,13 @@ http://icecast.funradio.fr/fun-1-44-128
 http://europe2.lmn.fm/europe2.mp3
 #EXTINF:-1 tvg-id="nrj.fr" tvg-name="NRJ" tvg-logo="https://img.nrj.fr/8loJFyDgG_Gm_fgnk1fhkYIewhI=/medias%2F2021%2F06%2Flogo-nrj_60db2627d4729.svg" tvg-country="FR" group-title="🎼 Musique",NRJ
 https://scdn.nrjaudio.fm/adwz2/fr/30001/mp3_128.mp3
-#EXTINF:-1 tvg-id="nostalgie.fr" tvg-name="Nostalgie" tvg-logo="https://img.nrj.fr/L3zosrZkW7lmgFtxF9yG8USZq6c=/medias%2F2022%2F02%2F62150f1f4ce26_62150f240ef6d.svg" tvg-country="FR" group-title="🎼 Musique",Nostalgie
+#EXTINF:-1 tvg-id="nostalgie.fr" tvg-name="Nostalgie" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/nostalgie.png" tvg-country="FR" group-title="🎼 Musique",Nostalgie
 https://streaming.nrjaudio.fm/ouwgwqsk6j4d
-#EXTINF:-1 tvg-id="cheriefm.fr" tvg-name="Chérie FM" tvg-logo="https://ui-avatars.com/api/?name=Ch%C3%A9rie+FM&size=256&background=random&bold=true&format=png" tvg-country="FR" group-title="🎼 Musique",Chérie FM
+#EXTINF:-1 tvg-id="cheriefm.fr" tvg-name="Chérie FM" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/cherie-fm.png" tvg-country="FR" group-title="🎼 Musique",Chérie FM
 https://cdnradio.streamakaci.com/cheriefm1.mp3
 #EXTINF:-1 tvg-id="rirechansons.fr" tvg-name="Rire & Chansons" tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.rireetchansons.fr&size=256" tvg-country="FR" group-title="🎼 Musique",Rire & Chansons
 https://streaming.nrjaudio.fm/ousguym4z85f
-#EXTINF:-1 tvg-id="skyrock.fr" tvg-name="Skyrock" tvg-logo="https://play-lh.googleusercontent.com/dPiQ01OUKZVfRZUbbb-EVK5g9miS_K-xrxHgmBbynGG-GQ53yt3GzFKr0zUTnb-xswQ=s200-rw" tvg-country="FR" group-title="🎼 Musique",Skyrock
+#EXTINF:-1 tvg-id="skyrock.fr" tvg-name="Skyrock" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/skyrock.png" tvg-country="FR" group-title="🎼 Musique",Skyrock
 http://icecast.skyrock.net/s/natio_mp3_128k
 #EXTINF:-1 tvg-id="rfm.fr" tvg-name="RFM" tvg-logo="https://station-images-prod.radio-assets.com/300/rfmpt.png" tvg-country="FR" group-title="🎼 Musique",RFM
 http://stream.rfm.fr/rfm.mp3
