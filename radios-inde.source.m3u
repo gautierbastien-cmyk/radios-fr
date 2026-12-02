@@ -16,7 +16,7 @@ https://admin.stream.rinse.fm/proxy/rinse_uk/stream
 https://worldwide-fm.radiocult.fm/stream
 #EXTINF:-1 tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://netilradio.com&size=256" tvg-country="GB" group-title="📡 Radios indé",Netil Radio
 https://netilradio.out.airtime.pro/netilradio_a
-#EXTINF:-1 tvg-logo="https://noodsradio.com/_nuxt/noods-logo.CgUioM5-.svg" tvg-country="GB" group-title="📡 Radios indé",Noods Radio
+#EXTINF:-1 tvg-logo="https://noodsradio.com/apple-touch-icon.png" tvg-country="GB" group-title="📡 Radios indé",Noods Radio
 https://noods-radio.radiocult.fm/stream
 #EXTINF:-1 tvg-logo="https://kioskradio.com/favicon.png" tvg-country="BE" group-title="📡 Radios indé",Kiosk Radio
 https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b

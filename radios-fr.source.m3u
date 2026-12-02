@@ -37,7 +37,7 @@ https://icecast.radiofrance.fr/fiphiphop-midfi.mp3
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
 #EXTINF:-1 tvg-logo="https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg" group-title="📰 Info",Europe 1
 https://stream.europe1.fr/europe1.mp3
-#EXTINF:-1 tvg-logo="http://www.rfi.fr/apple-touch-icon.png" group-title="📰 Info",RFI Monde
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RFI_logo_2013.svg/500px-RFI_logo_2013.svg.png" group-title="📰 Info",RFI Monde
 https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3
 #EXTINF:-1 tvg-logo="https://www.bfmtv.com/android-icon-192x192.png" group-title="📰 Info",BFM Business
 https://audio.bfmtv.com/bfmbusiness_128.mp3

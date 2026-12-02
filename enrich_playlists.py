@@ -65,7 +65,7 @@ def site_icon(homepage):
 
 
 def avatar(name):
-    return f"https://ui-avatars.com/api/?name={quote_plus(name[:40])}&size=256&background=random&bold=true"
+    return f"https://ui-avatars.com/api/?name={quote_plus(name[:40])}&size=256&background=random&bold=true&format=png"
 
 
 def parse_m3u(path):

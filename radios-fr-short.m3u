@@ -54,7 +54,7 @@ https://admin.stream.rinse.fm/proxy/rinse_uk/stream
 https://worldwide-fm.radiocult.fm/stream
 #EXTINF:-1 tvg-id="netilradio.fr" tvg-name="Netil Radio" tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://netilradio.com&size=256" tvg-country="GB" radio="true" group-title="📡 Radios indé",Netil Radio
 https://netilradio.out.airtime.pro/netilradio_a
-#EXTINF:-1 tvg-id="noodsradio.fr" tvg-name="Noods Radio" tvg-logo="https://noodsradio.com/_nuxt/noods-logo.CgUioM5-.svg" tvg-country="GB" radio="true" group-title="📡 Radios indé",Noods Radio
+#EXTINF:-1 tvg-id="noodsradio.fr" tvg-name="Noods Radio" tvg-logo="https://noodsradio.com/apple-touch-icon.png" tvg-country="GB" radio="true" group-title="📡 Radios indé",Noods Radio
 https://noods-radio.radiocult.fm/stream
 #EXTINF:-1 tvg-id="kioskradio.fr" tvg-name="Kiosk Radio" tvg-logo="https://station-images-prod.radio-assets.com/300/lautfm-kioskradio.jpeg" tvg-country="BE" radio="true" group-title="📡 Radios indé",Kiosk Radio
 https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b
@@ -74,7 +74,7 @@ https://radioraheem.out.airtime.pro/radioraheem_a
 https://dublab.out.airtime.pro/dublab_a
 #EXTINF:-1 tvg-id="kexp.fr" tvg-name="KEXP" tvg-logo="http://www.kexp.org/static/assets/img/favicon-32x32.png" tvg-country="US" radio="true" group-title="📡 Radios indé",KEXP
 https://kexp.streamguys1.com/kexp160.aac
-#EXTINF:-1 tvg-id="orokoradio.fr" tvg-name="Oroko Radio" tvg-logo="https://ui-avatars.com/api/?name=Oroko+Radio&size=256&background=random&bold=true" tvg-country="GH" radio="true" group-title="📡 Radios indé",Oroko Radio
+#EXTINF:-1 tvg-id="orokoradio.fr" tvg-name="Oroko Radio" tvg-logo="https://ui-avatars.com/api/?name=Oroko+Radio&size=256&background=random&bold=true&format=png" tvg-country="GH" radio="true" group-title="📡 Radios indé",Oroko Radio
 https://oroko-radio.radiocult.fm/stream
 #EXTINF:-1 tvg-id="franceinter.fr" tvg-name="France Inter" tvg-logo="https://station-images-prod.radio-assets.com/300/franceinter.png" tvg-country="FR" group-title="📻 Radio France",France Inter
 https://icecast.radiofrance.fr/franceinter-midfi.mp3
@@ -114,7 +114,7 @@ https://icecast.radiofrance.fr/fiphiphop-midfi.mp3
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
 #EXTINF:-1 tvg-id="europe1.fr" tvg-name="Europe 1" tvg-logo="https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg" tvg-country="FR" group-title="📰 Info",Europe 1
 https://stream.europe1.fr/europe1.mp3
-#EXTINF:-1 tvg-id="rfimonde.fr" tvg-name="RFI Monde" tvg-logo="http://www.rfi.fr/apple-touch-icon.png" tvg-country="FR" group-title="📰 Info",RFI Monde
+#EXTINF:-1 tvg-id="rfimonde.fr" tvg-name="RFI Monde" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RFI_logo_2013.svg/500px-RFI_logo_2013.svg.png" tvg-country="FR" group-title="📰 Info",RFI Monde
 https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3
 #EXTINF:-1 tvg-id="bfmbusiness.fr" tvg-name="BFM Business" tvg-logo="https://station-images-prod.radio-assets.com/300/bfm.png" tvg-country="FR" group-title="📰 Info",BFM Business
 https://audio.bfmtv.com/bfmbusiness_128.mp3
@@ -130,7 +130,7 @@ http://europe2.lmn.fm/europe2.mp3
 https://scdn.nrjaudio.fm/adwz2/fr/30001/mp3_128.mp3
 #EXTINF:-1 tvg-id="nostalgie.fr" tvg-name="Nostalgie" tvg-logo="https://img.nrj.fr/L3zosrZkW7lmgFtxF9yG8USZq6c=/medias%2F2022%2F02%2F62150f1f4ce26_62150f240ef6d.svg" tvg-country="FR" group-title="🎼 Musique",Nostalgie
 https://streaming.nrjaudio.fm/ouwgwqsk6j4d
-#EXTINF:-1 tvg-id="cheriefm.fr" tvg-name="Chérie FM" tvg-logo="https://ui-avatars.com/api/?name=Ch%C3%A9rie+FM&size=256&background=random&bold=true" tvg-country="FR" group-title="🎼 Musique",Chérie FM
+#EXTINF:-1 tvg-id="cheriefm.fr" tvg-name="Chérie FM" tvg-logo="https://ui-avatars.com/api/?name=Ch%C3%A9rie+FM&size=256&background=random&bold=true&format=png" tvg-country="FR" group-title="🎼 Musique",Chérie FM
 https://cdnradio.streamakaci.com/cheriefm1.mp3
 #EXTINF:-1 tvg-id="rirechansons.fr" tvg-name="Rire & Chansons" tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.rireetchansons.fr&size=256" tvg-country="FR" group-title="🎼 Musique",Rire & Chansons
 https://streaming.nrjaudio.fm/ousguym4z85f
