@@ -126,7 +126,7 @@ http://icecast.rtl2.fr/rtl2-1-44-128?listen=webCwsBCggNCQgLDQUGBAcGBg
 http://icecast.funradio.fr/fun-1-44-128
 #EXTINF:-1 tvg-id="europe2.fr" tvg-name="Europe 2" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Europe_2_noir_2024.png" tvg-country="FR" group-title="🎼 Musique",Europe 2
 http://europe2.lmn.fm/europe2.mp3
-#EXTINF:-1 tvg-id="nrj.fr" tvg-name="NRJ" tvg-logo="https://ui-avatars.com/api/?name=NRJ&size=256&background=random&bold=true" tvg-country="FR" group-title="🎼 Musique",NRJ
+#EXTINF:-1 tvg-id="nrj.fr" tvg-name="NRJ" tvg-logo="https://ui-avatars.com/api/?name=NRJ&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-country="FR" group-title="🎼 Musique",NRJ
 https://scdn.nrjaudio.fm/adwz2/fr/30001/mp3_128.mp3
 #EXTINF:-1 tvg-id="nostalgie.fr" tvg-name="Nostalgie" tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.nostalgie.fr&size=256" tvg-country="FR" group-title="🎼 Musique",Nostalgie
 https://streaming.nrjaudio.fm/ouwgwqsk6j4d
