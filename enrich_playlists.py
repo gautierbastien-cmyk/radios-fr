@@ -94,6 +94,7 @@ LOGO_OVERRIDES.update({"rinsefrance": "logos/rinse.png", "rinsefm": "logos/rinse
 # Logos officiels en 960 px (Wikimedia Commons) : les favicons de ces radios étaient pixelisés sur TV
 LOGO_OVERRIDES.update({"nostalgie": "logos/nostalgie.png", "cheriefm": "logos/cherie-fm.png", "skyrock": "logos/skyrock.png",
                        "europe1": "logos/europe-1.png", "rmc": "logos/rmc.png", "kexp": "logos/kexp.png"})
+LOGO_OVERRIDES.update({"bfmbusiness": "logos/bfm-business.png", "europe2": "logos/europe-2.png", "franceculture": "logos/france-culture.png", "franceinter": "logos/france-inter.png", "franceinfo": "logos/franceinfo.png", "funradio": "logos/fun-radio.png", "radioclassique": "logos/radio-classique.png", "rtl": "logos/rtl.png", "rtl2": "logos/rtl2.png"})
 # Logos officiels en 300-600 px trouvés sur radio.net / TuneIn (nom exact) pour les radios dont le favicon
 # était trop petit : nom normalisé -> URL complète. Les logos faits main ci-dessus restent prioritaires.
 _TROUVES = Path(__file__).with_name("logos") / "overrides.json"

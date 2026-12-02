@@ -76,15 +76,15 @@ https://dublab.out.airtime.pro/dublab_a
 https://kexp.streamguys1.com/kexp160.aac
 #EXTINF:-1 tvg-id="orokoradio.fr" tvg-name="Oroko Radio" tvg-logo="https://ui-avatars.com/api/?name=Oroko+Radio&size=256&background=random&bold=true&format=png" tvg-country="GH" radio="true" group-title="📡 Radios indé",Oroko Radio
 https://oroko-radio.radiocult.fm/stream
-#EXTINF:-1 tvg-id="rtl.fr" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" tvg-country="FR" group-title="📰 Info & Talk",RTL
+#EXTINF:-1 tvg-id="rtl.fr" tvg-name="RTL" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/rtl.png" tvg-country="FR" group-title="📰 Info & Talk",RTL
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
 #EXTINF:-1 tvg-id="franceinfo2.fr" tvg-name="France Info" tvg-logo="https://station-images-prod.radio-assets.com/300/franceinfo.png" tvg-country="FR" group-title="📰 Info & Talk",France Info
 http://icecast.radiofrance.fr/franceinfo-hifi.aac
 #EXTINF:-1 tvg-id="europe12.fr" tvg-name="Europe 1" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/europe-1.png" tvg-country="FR" group-title="📰 Info & Talk",Europe 1
 https://europe1.lmn.fm/europe1.mp3
-#EXTINF:-1 tvg-id="franceinter2.fr" tvg-name="France Inter" tvg-logo="https://station-images-prod.radio-assets.com/300/franceinter.png" tvg-country="FR" group-title="📰 Info & Talk",France Inter
+#EXTINF:-1 tvg-id="franceinter2.fr" tvg-name="France Inter" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/france-inter.png" tvg-country="FR" group-title="📰 Info & Talk",France Inter
 http://direct.franceinter.fr/live/franceinter-midfi.mp3
-#EXTINF:-1 tvg-id="franceculture2.fr" tvg-name="France Culture" tvg-logo="https://www.radiofrance.fr/external/favicons/franceculture/favicon.png" tvg-country="FR" group-title="📰 Info & Talk",France Culture
+#EXTINF:-1 tvg-id="franceculture2.fr" tvg-name="France Culture" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/france-culture.png" tvg-country="FR" group-title="📰 Info & Talk",France Culture
 http://icecast.radiofrance.fr/franceculture-hifi.aac
 #EXTINF:-1 tvg-id="rfichinese.fr" tvg-name="RFI-Chinese" tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.rfi.fr&size=256" tvg-country="FR" group-title="📰 Info & Talk",RFI-Chinese
 https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
@@ -92,7 +92,7 @@ https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
 https://rfiafrique64k.ice.infomaniak.ch/rfimonde-64.mp3
 #EXTINF:-1 tvg-id="sudradio2.fr" tvg-name="Sud Radio" tvg-logo="https://cdn-profiles.tunein.com/s25241/images/logog.png" tvg-country="FR" group-title="📰 Info & Talk",Sud Radio
 https://ice.creacast.com/sudradio_aac
-#EXTINF:-1 tvg-id="bfmbusiness2.fr" tvg-name="BFM Business" tvg-logo="https://station-images-prod.radio-assets.com/300/bfm.png" tvg-country="FR" group-title="📰 Info & Talk",BFM Business
+#EXTINF:-1 tvg-id="bfmbusiness2.fr" tvg-name="BFM Business" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/bfm-business.png" tvg-country="FR" group-title="📰 Info & Talk",BFM Business
 http://audio.bfmtv.com/bfmbusiness_128.mp3?aw_0_1st.playerId=BFMBusiness_audio_web&aggregator=BFMBusiness_audio_web
 #EXTINF:-1 tvg-id="bfmradio128mp3.fr" tvg-name="BFM Radio (128.mp3)" tvg-logo="https://www.bfmtv.com/android-icon-192x192.png" tvg-country="FR" group-title="📰 Info & Talk",BFM Radio (128.mp3)
 https://audio.bfmtv.com/bfmradio_128.mp3
@@ -552,7 +552,7 @@ https://ecmanager3.pro-fhi.net/militiaunderground
 http://direct.fipradio.fr/live/fipnouveautes-hifi.aac
 #EXTINF:-1 tvg-id="francemusique2.fr" tvg-name="France Musique" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/France_Musique_logo_2021.svg/500px-France_Musique_logo_2021.svg.png" tvg-country="FR" group-title="🎻 Classique",France Musique
 http://direct.francemusique.fr/live/francemusique-midfi.mp3
-#EXTINF:-1 tvg-id="radioclassique.fr" tvg-name="Radio Classique" tvg-logo="https://station-images-prod.radio-assets.com/300/radioclassique.png" tvg-country="FR" group-title="🎻 Classique",Radio Classique
+#EXTINF:-1 tvg-id="radioclassique.fr" tvg-name="Radio Classique" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/radio-classique.png" tvg-country="FR" group-title="🎻 Classique",Radio Classique
 https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3
 #EXTINF:-1 tvg-id="radioclassiquefrance.fr" tvg-name="Radio Classique (France)" tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radioclassique.fr&size=256" tvg-country="FR" group-title="🎻 Classique",Radio Classique (France)
 https://str0.creacast.com/classique1
@@ -1266,7 +1266,7 @@ https://radiosun.ice.infomaniak.ch/radiosun-high.mp3
 https://radio4.pro-fhi.net/live/RadioFRESH?t=1788083035038
 #EXTINF:-1 tvg-id="allzicradioblack.fr" tvg-name="Allzic Radio Black" tvg-logo="https://www.allzicradio.com/icon-hires.png" tvg-country="FR" group-title="🎤 Rap & R&B",Allzic Radio Black
 http://allzic04.ice.infomaniak.ch/allzic04.mp3
-#EXTINF:-1 tvg-id="funradio.fr" tvg-name="Fun Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Logo_Fun_Radio_%282021%29.svg/langfr-1280px-Logo_Fun_Radio_%282021%29.svg.png" tvg-country="FR" group-title="🎧 Électro & Dance",FUN Radio
+#EXTINF:-1 tvg-id="funradio.fr" tvg-name="Fun Radio" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/fun-radio.png" tvg-country="FR" group-title="🎧 Électro & Dance",FUN Radio
 http://icecast.funradio.fr/fun-1-44-128
 #EXTINF:-1 tvg-id="eurodance90radio.fr" tvg-name="EuroDance 90 radio" tvg-logo="https://cdn-profiles.tunein.com/s268532/images/logog.jpg" tvg-country="FR" group-title="🎧 Électro & Dance",EuroDance 90 radio
 https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323
@@ -1734,7 +1734,7 @@ http://allzic36.ice.infomaniak.ch/allzic36.mp3
 http://radio.dogmazic.net:8000/stream.mp3
 #EXTINF:-1 tvg-id="radiomix.fr" tvg-name="RADIO-MIX" tvg-logo="https://cdn-profiles.tunein.com/s269117/images/logog.png" tvg-country="FR" group-title="🎧 Électro & Dance",RADIO-MIX
 http://andromeda.shoutca.st:8427/stream
-#EXTINF:-1 tvg-id="europe2.fr" tvg-name="Europe 2" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Europe_2_noir_2024.png" tvg-country="FR" group-title="🎸 Rock & Metal",Europe 2
+#EXTINF:-1 tvg-id="europe2.fr" tvg-name="Europe 2" tvg-logo="https://raw.githubusercontent.com/gautierbastien-cmyk/radios-fr/main/logos/europe-2.png" tvg-country="FR" group-title="🎸 Rock & Metal",Europe 2
 http://europe2.lmn.fm/europe2.mp3
 #EXTINF:-1 tvg-id="rfmpoprock.fr" tvg-name="RFM POP-ROCK" tvg-logo="https://cdn-profiles.tunein.com/s309246/images/logog.jpg" tvg-country="FR" group-title="🎸 Rock & Metal",RFM POP-ROCK
 https://stream.rfm.fr/rfm-wr10.aac
