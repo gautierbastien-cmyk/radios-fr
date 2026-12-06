@@ -223,7 +223,7 @@ def main(fr_json, nts_json, live_json, folder):
         same = by_name.get(norm(e["name"]), [])
         homepage = (st or {}).get("homepage") or next((s["homepage"] for s in same if s.get("homepage")), "")
         if e["name"] in mixtapes:
-            cands = [mixtapes[e["name"]]["media"].get("picture_medium", ""), NTS_LOGO]
+            cands = [mixtapes[e["name"]]["media"].get("picture_large", ""), mixtapes[e["name"]]["media"].get("picture_medium", ""), NTS_LOGO]  # 1600 px
         elif "NTS" in e["group"]:
             cands = [NTS_LOGO]
         else:
